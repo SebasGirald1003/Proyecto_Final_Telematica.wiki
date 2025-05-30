@@ -1,6 +1,6 @@
 # Evidencias Capturas de pantalla
 ## 1. Configuración del servidor DNS (BIND)
-![Instancia AWS](https://github.com/user-attachments/assets/3d5750aa-a371-4583-a16e-06d50be651e1)
+![aws desktop](https://github.com/user-attachments/assets/6eb45ce8-0b70-42c1-bd21-02a0e40b24bf)
 ![Ip publica instancia aws](https://github.com/user-attachments/assets/5f01832e-0376-41f8-b8dc-68b206444a99)
 ![Configuración del servidor DNS (BIND) - La declaración de zona directa e inversa](https://github.com/user-attachments/assets/8fdf0437-3a16-46be-85f7-d0a52c7cafe9)
 
