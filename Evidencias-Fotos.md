@@ -1,25 +1,23 @@
 # Evidencias Capturas de pantalla
 ## 1. Configuración del servidor DNS (BIND)
 ![aws desktop](https://github.com/user-attachments/assets/6eb45ce8-0b70-42c1-bd21-02a0e40b24bf)
-![Ip publica instancia aws](https://github.com/user-attachments/assets/5f01832e-0376-41f8-b8dc-68b206444a99)
-![Configuración del servidor DNS (BIND) - La declaración de zona directa e inversa](https://github.com/user-attachments/assets/8fdf0437-3a16-46be-85f7-d0a52c7cafe9)
-
+![ip publica aws](https://github.com/user-attachments/assets/d8975eb1-1247-42f8-b6cc-b7f818dcb5ba)
+![Configuración del servidor DNS (BIND) - La declaración de zona directa e inversa](https://github.com/user-attachments/assets/4c39c532-1373-4c7d-8715-f1425cd35d7a)
 
 ## 2. Contenido de archivos de zona
 ### Captura #2: Archivo de zona directa db.grupox.local
-![Archivo de zona directa db grupox local](https://github.com/user-attachments/assets/0d3f3f91-1c32-4bf5-813c-951f040ff40c)
+![Archivo de zona directa db grupox local](https://github.com/user-attachments/assets/8ee0b0b4-9aaf-4030-bd60-9cdd932616b8)
 
 ### Captura #3: Archivo de zona inversa db.192.168.1
-![Archivo de zona inversa db 192 168 1](https://github.com/user-attachments/assets/89e7a35e-66ab-43f2-81c1-7abdbe5adb61)
+![Archivo de zona inversa db 192 168 1](https://github.com/user-attachments/assets/30312160-4cd3-4e3d-93c5-3bbf868415cc)
 
 ## 3. Pruebas exitosas de resolución de nombres
 ### Captura #4: Prueba directa con dig y con servidor DNS explícito
-![Pruebas exitosas de resolución de nombres](https://github.com/user-attachments/assets/a0a86a2a-09b5-48d7-bebe-902aad11e331)
+![Pruebas exitosas de resolución de nombres](https://github.com/user-attachments/assets/26752dd3-0a73-4b9c-9a46-3b8884641b33)
 
 ### Captura #5: Prueba inversa con dig y con servidor DNS explícito
-![Pruebas exitosas de resolución de nombres de la resolución inversa](https://github.com/user-attachments/assets/be331a54-fbc3-4f25-a177-767a8c961031)
+![Pruebas exitosas de resolución de nombres de la resolución inversa](https://github.com/user-attachments/assets/b9c1c1da-8030-4f50-a21e-fc408b493344)
 
-# Evidencias Capturas de pantalla
 ## Configuración del archivo /etc/hosts en el cliente
 ![Captura7](https://github.com/user-attachments/assets/1f3cf126-4226-4962-8d5a-bf9e3e7f3b46)
 
