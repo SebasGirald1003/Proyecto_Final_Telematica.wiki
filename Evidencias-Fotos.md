@@ -18,23 +18,23 @@
 ### Captura #5: Prueba inversa con dig y con servidor DNS explícito
 ![Pruebas exitosas de resolución de nombres de la resolución inversa](https://github.com/user-attachments/assets/b9c1c1da-8030-4f50-a21e-fc408b493344)
 
-## Configuración del archivo /etc/hosts en el cliente
+## Captura #6: Configuración del archivo /etc/hosts en el cliente
 ![Captura7](https://github.com/user-attachments/assets/1f3cf126-4226-4962-8d5a-bf9e3e7f3b46)
 
-## Configuración del archivo /etc/resolv.conf en el cliente
+## Captura #7: Configuración del archivo /etc/resolv.conf en el cliente
 ![Captura1](https://github.com/user-attachments/assets/46e4e186-06ef-4f71-ba6b-4659a7a31a70)
 
-## Configuración del archivo de red /etc/netplan/50-cloud-init.yaml (cliente)
+## Captura #8: Configuración del archivo de red /etc/netplan/50-cloud-init.yaml (cliente)
 ![Captura4](https://github.com/user-attachments/assets/a4a6f8f6-99ae-439c-8349-1c91cf87ed87)
 
-## Configuración del servidor DNS en named.conf.options (servidor)
+## Captura #9: Configuración del servidor DNS en named.conf.options (servidor)
 ![Captura3](https://github.com/user-attachments/assets/659df98b-030a-40f0-a838-ebab8753f9cf)
 
-## Configuración del servidor DNS en named.conf.options (cliente)
+## Captura #10: Configuración del servidor DNS en named.conf.options (cliente)
 ![Captura2](https://github.com/user-attachments/assets/4b24aa83-0c7a-4e2c-9ca2-9a8e610d0564)
 
-## Prueba de resolución DNS usando dig google.com desde el cliente
+## Captura #11: Prueba de resolución DNS usando dig google.com desde el cliente
 ![Captura6](https://github.com/user-attachments/assets/5d842007-30fe-42ad-a55a-c09da4933044)
 
-## Prueba de resolución DNS usando dig [www.eafit.edu.co](http://www.eafit.edu.co/) desde el cliente
+## Captura #12: Prueba de resolución DNS usando dig [www.eafit.edu.co](http://www.eafit.edu.co/) desde el cliente
 ![Captura5](https://github.com/user-attachments/assets/86a75577-4958-4ceb-b02f-22131bdcae12)
