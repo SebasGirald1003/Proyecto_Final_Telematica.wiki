@@ -20,7 +20,7 @@
 ![Pruebas exitosas de resolución de nombres de la resolución inversa](https://github.com/user-attachments/assets/be331a54-fbc3-4f25-a177-767a8c961031)
 
 # Evidencias Capturas de pantalla
-## Configuración del archivo /etc/hosts
+## Configuración del archivo /etc/hosts en el cliente
 ![Captura7](https://github.com/user-attachments/assets/1f3cf126-4226-4962-8d5a-bf9e3e7f3b46)
 
 ## Configuración del archivo /etc/resolv.conf en el cliente
