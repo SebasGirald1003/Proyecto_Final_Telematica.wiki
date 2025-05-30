@@ -9,7 +9,7 @@
 ![Archivo de zona directa db grupox local](https://github.com/user-attachments/assets/8ee0b0b4-9aaf-4030-bd60-9cdd932616b8)
 
 ### Captura #3: Archivo de zona inversa db.192.168.1
-![Archivo de zona inversa db 192 168 1](https://github.com/user-attachments/assets/30312160-4cd3-4e3d-93c5-3bbf868415cc)
+![zona indirecta aa](https://github.com/user-attachments/assets/47c82178-6b56-4e99-a902-c1ef43fe23e3)
 
 ## 3. Pruebas exitosas de resolución de nombres
 ### Captura #4: Prueba directa con dig y con servidor DNS explícito
