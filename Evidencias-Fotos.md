@@ -29,10 +29,10 @@
 ## Configuración del archivo de red /etc/netplan/50-cloud-init.yaml (cliente)
 ![Captura4](https://github.com/user-attachments/assets/a4a6f8f6-99ae-439c-8349-1c91cf87ed87)
 
-## Configuración del servidor DNS en named.conf.options (cliente)
+## Configuración del servidor DNS en named.conf.options (servidor)
 ![Captura3](https://github.com/user-attachments/assets/659df98b-030a-40f0-a838-ebab8753f9cf)
 
-## Configuración del servidor DNS en named.conf.options (servidor)
+## Configuración del servidor DNS en named.conf.options (cliente)
 ![Captura2](https://github.com/user-attachments/assets/4b24aa83-0c7a-4e2c-9ca2-9a8e610d0564)
 
 ## Prueba de resolución DNS usando dig google.com desde el cliente
