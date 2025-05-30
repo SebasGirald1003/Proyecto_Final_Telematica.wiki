@@ -26,7 +26,7 @@
 ## Configuración del archivo /etc/resolv.conf en el cliente
 ![Captura1](https://github.com/user-attachments/assets/46e4e186-06ef-4f71-ba6b-4659a7a31a70)
 
-## Configuración del archivo de red /etc/netplan/50-cloud-init.yaml
+## Configuración del archivo de red /etc/netplan/50-cloud-init.yaml (cliente)
 ![Captura4](https://github.com/user-attachments/assets/a4a6f8f6-99ae-439c-8349-1c91cf87ed87)
 
 ## Configuración del servidor DNS en named.conf.options (cliente)
