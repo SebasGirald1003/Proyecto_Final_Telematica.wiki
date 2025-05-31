@@ -18,6 +18,7 @@
 ### Captura #5: Prueba inversa con dig y con servidor DNS explícito
 ![Pruebas exitosas de resolución de nombres de la resolución inversa](https://github.com/user-attachments/assets/b9c1c1da-8030-4f50-a21e-fc408b493344)
 
+## 4. Configuración cliente-servidor y direccionamiento a dominios públicos.
 ## Captura #6: Configuración del archivo /etc/hosts en el cliente
 ![Captura7](https://github.com/user-attachments/assets/1f3cf126-4226-4962-8d5a-bf9e3e7f3b46)
 
@@ -32,6 +33,8 @@
 
 ## Captura #10: Configuración del servidor DNS en named.conf.options (cliente)
 ![Captura2](https://github.com/user-attachments/assets/4b24aa83-0c7a-4e2c-9ca2-9a8e610d0564)
+
+## 5. Pruebas de resolución DNS desde el cliente.
 
 ## Captura #11: Prueba de resolución DNS usando dig google.com desde el cliente
 ![Captura6](https://github.com/user-attachments/assets/5d842007-30fe-42ad-a55a-c09da4933044)
